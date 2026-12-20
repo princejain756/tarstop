@@ -1,0 +1,39 @@
+{
+  "name": "tarstop",
+  "version": "0.1.0",
+  "description": "Zero-dependency pre-publish inspector for npm tarballs, wheels, and dist/ folders. Catches exposed source maps with sourcesContent, dotfiles, VCS metadata, DB dumps, and high-confidence tokens before they ship without printing secret values.",
+  "type": "module",
+  "bin": {
+    "tarstop": "./bin/tarstop.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "npm",
+    "security",
+    "sourcemap",
+    "tarball",
+    "prepublish",
+    "secrets",
+    "wheel",
+    "ci",
+    "release",
+    "cli"
+  ],
+  "author": "Prince Jain <princejain756@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/princejain756/tarstop.git"
+  }
+}
