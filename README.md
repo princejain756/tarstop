@@ -1,17 +1,19 @@
 # tarstop
 
+npm: https://www.npmjs.com/package/tarstop
+
 Zero-dependency pre-publish inspector for npm tarballs (`.tgz`), Python wheels (`.whl`), `.zip` archives, and `dist/` folders. It checks only the bytes you are about to ship and prints `SHIP` or `BLOCK` without echoing secret values or embedded source code.
 
 ```bash
-npx -y github:princejain756/tarstop --pack
+npx -y tarstop --pack
 ```
 
 Or point it straight at a build directory or archive:
 
 ```bash
-npx -y github:princejain756/tarstop dist/
-npx -y github:princejain756/tarstop my-pkg-1.0.0.tgz
-npx -y github:princejain756/tarstop my_pkg-0.1.0-py3-none-any.whl
+npx -y tarstop dist/
+npx -y tarstop my-pkg-1.0.0.tgz
+npx -y tarstop my_pkg-0.1.0-py3-none-any.whl
 ```
 
 ## Why this exists
@@ -56,7 +58,7 @@ Note on `axios-1.22.0.tgz`: axios is open-source, so shipping source maps with `
 ```json
 {
   "scripts": {
-    "prepublishOnly": "npx -y github:princejain756/tarstop --pack"
+    "prepublishOnly": "npx -y tarstop --pack"
   }
 }
 ```

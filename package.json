@@ -4,7 +4,7 @@
   "description": "Zero-dependency pre-publish inspector for npm tarballs, wheels, and dist/ folders. Catches exposed source maps with sourcesContent, dotfiles, VCS metadata, DB dumps, and high-confidence tokens before they ship without printing secret values.",
   "type": "module",
   "bin": {
-    "tarstop": "./bin/tarstop.js"
+    "tarstop": "bin/tarstop.js"
   },
   "files": [
     "bin",
@@ -34,6 +34,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/princejain756/tarstop.git"
+    "url": "git+https://github.com/princejain756/tarstop.git"
+  },
+  "homepage": "https://github.com/princejain756/tarstop#readme",
+  "bugs": {
+    "url": "https://github.com/princejain756/tarstop/issues"
   }
 }
